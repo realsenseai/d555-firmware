@@ -4,7 +4,6 @@ release_date: "{{RELEASE_DATE}}"
 min_sdk_version: "{{SDK_VERSION}}"
 fw_file: "{{FW_FILE}}"
 fw_sha256: "{{FW_SHA256}}"
-download_url: "{{DOWNLOAD_URL}}"
 ---
 
 # D555 Early Access Firmware {{FW_VERSION}}

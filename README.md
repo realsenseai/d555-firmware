@@ -13,7 +13,7 @@ Release notes and errata for **RealSense D555 Early Access firmware**.
 | --- | --- |
 | [`ERRATA.md`](ERRATA.md) | Known issues and limitations, updated for each release |
 | [`releases/`](releases/) | Release notes, one file per firmware version |
-| [Releases tab](../../releases) | One GitHub Release per firmware version, with a link to its download package |
+| [Releases tab](../../releases) | One GitHub Release per firmware version, with a link to the download page |
 
 To get notified about new firmware, click **Watch → Custom → Releases** at the top of this page.
 
