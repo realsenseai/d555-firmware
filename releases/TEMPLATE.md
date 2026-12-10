@@ -14,8 +14,6 @@ fw_sha256: "{{FW_SHA256}}"
 
 ## What's new
 
-<!-- REVIEWER: keep only the customer-facing items. Remove internal ticket links and internal-only details. -->
-
 {{NEW_FEATURES}}
 
 ## Fixed issues
@@ -25,14 +23,3 @@ fw_sha256: "{{FW_SHA256}}"
 ## Known issues
 
 See [ERRATA.md](../ERRATA.md).
-
----
-
-<details>
-<summary>Draft source (delete this section before merging)</summary>
-
-Generated from the internal release notes page: {{NOTES_SOURCE}}
-
-{{RAW_NOTES}}
-
-</details>
