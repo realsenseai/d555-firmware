@@ -21,7 +21,7 @@ To get notified about new firmware, click **Watch → Custom → Releases** at t
 
 Each package downloaded from the website is a zip with:
 
-- `rvp-flash-dfu-release-signed-<version>.img`: the signed firmware image
+- `D555_<version>-Early-Access.signed.img`: the signed firmware image
 - `RELEASE_NOTES.md`: the release notes for this version (same as `releases/<version>.md`)
 - the RealSense firmware license / legal notice
 
